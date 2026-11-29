@@ -82,13 +82,6 @@ My current areas of interest include:
 - DevOps and CI/CD Practices
 - Practical AI Application Development
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Iam-Zahid&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Iam-Zahid&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
